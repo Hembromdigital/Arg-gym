@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #090d16;
+    color: #f1f5f9;
+  }
+}
+
+.heading-font {
+  font-family: 'Syne', 'Outfit', sans-serif;
+}
+
+/* Custom glow effects for fitness vibe */
+.glow-orange {
+  box-shadow: 0 0 25px -5px rgba(255, 94, 20, 0.4);
+}
+
+.glow-orange-lg {
+  box-shadow: 0 0 45px -5px rgba(255, 94, 20, 0.55);
+}
+
+.glow-gold {
+  box-shadow: 0 0 25px -5px rgba(251, 191, 36, 0.35);
+}
+
+.gradient-border {
+  background: linear-gradient(135deg, rgba(255, 94, 20, 0.4) 0%, rgba(255, 255, 255, 0.05) 50%, rgba(251, 191, 36, 0.2) 100%);
+}
+
+.text-gradient-orange {
+  background: linear-gradient(135deg, #ff7a00 0%, #ff5e14 50%, #fbbf24 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+

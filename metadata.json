@@ -1,0 +1,6 @@
+{
+  "name": "ARG FITNESS - Gym & Fitness Center",
+  "description": "Premier fitness club in Rehla, Jharkhand featuring modern strength and cardio equipment, certified trainers, interactive BMI calculator, and flexible membership plans.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
